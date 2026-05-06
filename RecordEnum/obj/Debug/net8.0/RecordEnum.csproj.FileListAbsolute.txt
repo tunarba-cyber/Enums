@@ -1,0 +1,15 @@
+C:\Users\Pc\source\repos\RecordEnum\RecordEnum\bin\Debug\net8.0\RecordEnum.exe
+C:\Users\Pc\source\repos\RecordEnum\RecordEnum\bin\Debug\net8.0\RecordEnum.deps.json
+C:\Users\Pc\source\repos\RecordEnum\RecordEnum\bin\Debug\net8.0\RecordEnum.runtimeconfig.json
+C:\Users\Pc\source\repos\RecordEnum\RecordEnum\bin\Debug\net8.0\RecordEnum.dll
+C:\Users\Pc\source\repos\RecordEnum\RecordEnum\bin\Debug\net8.0\RecordEnum.pdb
+C:\Users\Pc\source\repos\RecordEnum\RecordEnum\obj\Debug\net8.0\RecordEnum.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc\source\repos\RecordEnum\RecordEnum\obj\Debug\net8.0\RecordEnum.AssemblyInfoInputs.cache
+C:\Users\Pc\source\repos\RecordEnum\RecordEnum\obj\Debug\net8.0\RecordEnum.AssemblyInfo.cs
+C:\Users\Pc\source\repos\RecordEnum\RecordEnum\obj\Debug\net8.0\RecordEnum.csproj.CoreCompileInputs.cache
+C:\Users\Pc\source\repos\RecordEnum\RecordEnum\obj\Debug\net8.0\RecordEnum.sourcelink.json
+C:\Users\Pc\source\repos\RecordEnum\RecordEnum\obj\Debug\net8.0\RecordEnum.dll
+C:\Users\Pc\source\repos\RecordEnum\RecordEnum\obj\Debug\net8.0\refint\RecordEnum.dll
+C:\Users\Pc\source\repos\RecordEnum\RecordEnum\obj\Debug\net8.0\RecordEnum.pdb
+C:\Users\Pc\source\repos\RecordEnum\RecordEnum\obj\Debug\net8.0\RecordEnum.genruntimeconfig.cache
+C:\Users\Pc\source\repos\RecordEnum\RecordEnum\obj\Debug\net8.0\ref\RecordEnum.dll
